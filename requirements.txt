@@ -1,0 +1,12 @@
+# =============================================================================
+# Python dependencies — Surface Water NDWI Time Series
+# Project: 02_Surface_Water_NDWI_TimeSeries
+# =============================================================================
+# Install with:   pip install -r requirements.txt
+
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+scipy>=1.9.0
+pathlib2>=2.3.7   # included in Python 3.4+ stdlib; listed for clarity
